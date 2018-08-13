@@ -1,11 +1,13 @@
-# What is Cloudbox?
+# What is ARMBand?
 
-- [Cloudbox](https://cloudbox.rocks) is an [Ansible](https://www.ansible.com/how-ansible-works) and [docker](https://www.docker.com/what-container) based solution for rapidly deploying a cloud media server on any x64 Ubuntu Server.  
-
+- ARMBand is an ARM fork of [Cloudbox](https://cloudbox.rocks), a x64 Ubuntu Server [Ansible](https://www.ansible.com/how-ansible-works) and [docker](https://www.docker.com/what-container) based solution for rapidly deploying a cloud media server.
+  
 - Primary functions are: the automatic acquisition of media, storing that media on the cloud, and the ability to play your media from anywhere.
 
+# Why an ARM Fork?
+New ARM SBC (Single Board Computers) (like Raspberry PI 3+, Pine64 Rock64 etc) make great samll, inexpensive, power efficient and silent home servers. While [Scaleway](https://www.scaleway.com/pricing/) offers cheap ARM based cloud instances.
 
-# Why use Cloudbox?
+# Why use ARMBand?
 
 ### Custom Domains
 
