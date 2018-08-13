@@ -4,7 +4,7 @@
   
 - Primary functions are: the automatic acquisition of media, storing that media on the cloud, and the ability to play your media from anywhere.
 
-# Why an ARM Fork?
+# Why a Fork for ARM?
 New ARM SBC (Single Board Computers) (like Raspberry PI 3+, Pine64 Rock64 etc) make great samll, inexpensive, power efficient and silent home servers. While [Scaleway](https://www.scaleway.com/pricing/) offers cheap ARM based cloud instances.
 
 # Why use ARMBand?
